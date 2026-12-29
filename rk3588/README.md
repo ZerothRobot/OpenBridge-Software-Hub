@@ -13,7 +13,8 @@
 | 项目 | 说明 |
 | --- | --- |
 | **压缩包名称** | `recovery-v1.1.0-1228.zip` |
+| **压缩包大小** | 约 1.3 GB |
 | **解压后文件** | `recovery.img` |
 | **镜像大小** | 约 5 GB |
-| **校验方式** | MD5 |
-| **校验值** | 详见[对应版本的发布说明](https://github.com/ZerothRobot/OpenBridge-Software-Hub/releases/tag/rk3588-recovery-v1.1.0-1228) |
+| **MD5 校验值** | `d38c3169ca27776b1714213b19427ae7` |
+
